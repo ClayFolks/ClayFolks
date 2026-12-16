@@ -5,8 +5,10 @@ Developer in Virginia building practical, privacy-first web apps and PWAs.
 ### Featured projects
 
 - **[Subscription Slayer](https://clayfolks.github.io/subscription-slayer/)**: find forgotten subscriptions, see what they really cost, and track what you save by cancelling them. A private, offline-first PWA with no account or backend. [Live app](https://clayfolks.github.io/subscription-slayer/) · [Repo](https://github.com/ClayFolks/subscription-slayer)
-- **[Rumi Daily](https://github.com/ClayFolks/rumi-daily)**: a small installable web app that shows one couplet of Rumi each day, in Persian and English, with favorites and shareable image cards.
-- **[Mercedes-Benz](https://github.com/ClayFolks/Mercedes-Benz)**: an educational recreation of the Mercedes-Benz U.S. website, built with HTML, CSS, and JavaScript.
+- **[Scam Radar](https://clayfolks.github.io/scam-radar/)**: paste a suspicious text or link and see the risk, with highlighted red flags, a link inspector, and a quiz. Works offline. [Live app](https://clayfolks.github.io/scam-radar/) · [Repo](https://github.com/ClayFolks/scam-radar)
+- **[Negotiation Gym](https://clayfolks.github.io/negotiation-gym/)**: practice salary, raise, bill, rent, car, and freelance negotiations in branching scenarios, with scoring, a tactic library, and a script builder. [Live app](https://clayfolks.github.io/negotiation-gym/) · [Repo](https://github.com/ClayFolks/negotiation-gym)
+- **[Rumi Daily](https://clayfolks.github.io/rumi-daily/)**: a small installable web app that shows one couplet of Rumi each day, in Persian and English, with favorites and shareable image cards. [Live app](https://clayfolks.github.io/rumi-daily/) · [Repo](https://github.com/ClayFolks/rumi-daily)
+- **[Mercedes-Benz](https://clayfolks.github.io/Mercedes-Benz/)**: an educational recreation of the Mercedes-Benz U.S. website, built with HTML, CSS, and JavaScript. [Live site](https://clayfolks.github.io/Mercedes-Benz/) · [Repo](https://github.com/ClayFolks/Mercedes-Benz)
 
 ### Tech I use
 
@@ -21,3 +23,21 @@ Developer in Virginia building practical, privacy-first web apps and PWAs.
 ### Support my work
 
 If you find my projects useful, you can support me on [Ko-fi](https://ko-fi.com/clayfolks). ☕
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
