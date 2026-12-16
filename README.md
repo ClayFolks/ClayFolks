@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hi, I'm ClayFolks 👋
 
-<!--
-**ClayFolks/ClayFolks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Developer in Virginia building practical, privacy-first web apps and PWAs.
 
-Here are some ideas to get you started:
+### Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Subscription Slayer](https://clayfolks.github.io/subscription-slayer/)**: find forgotten subscriptions, see what they really cost, and track what you save by cancelling them. A private, offline-first PWA with no account or backend. [Live app](https://clayfolks.github.io/subscription-slayer/) · [Repo](https://github.com/ClayFolks/subscription-slayer)
+- **[Rumi Daily](https://github.com/ClayFolks/rumi-daily)**: a small installable web app that shows one couplet of Rumi each day, in Persian and English, with favorites and shareable image cards.
+- **[Mercedes-Benz](https://github.com/ClayFolks/Mercedes-Benz)**: an educational recreation of the Mercedes-Benz U.S. website, built with HTML, CSS, and JavaScript.
+
+### Tech I use
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat&logo=pwa&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+
+### Support my work
+
+If you find my projects useful, you can support me on [Ko-fi](https://ko-fi.com/clayfolks). ☕
