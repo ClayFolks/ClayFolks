@@ -10,6 +10,7 @@ Developer in Virginia building practical, privacy-first web apps and PWAs.
 - **[Rumi Daily](https://clayfolks.github.io/rumi-daily/)**: a small installable web app that shows one couplet of Rumi each day, in Persian and English, with favorites and shareable image cards. [Live app](https://clayfolks.github.io/rumi-daily/) · [Repo](https://github.com/ClayFolks/rumi-daily)
 - **[Word Roots Atlas](https://clayfolks.github.io/word-roots-atlas/)**: trace everyday English words back through the languages that carried them, with a word of the day and an origin quiz. [Live app](https://clayfolks.github.io/word-roots-atlas/) · [Repo](https://github.com/ClayFolks/word-roots-atlas)
 - **[Daylight Budget](https://clayfolks.github.io/daylight-budget/)**: see how much daylight you get around your work or school day, with sunrise, golden hour and a year-long day-length chart. [Live app](https://clayfolks.github.io/daylight-budget/) · [Repo](https://github.com/ClayFolks/daylight-budget)
+- **[Real Pay Atlas](https://clayfolks.github.io/real-pay-atlas/)**: compare what a paycheck actually buys across 36 global cities after taxes, rent, living costs and currency exchange. [Live app](https://clayfolks.github.io/real-pay-atlas/) · [Repo](https://github.com/ClayFolks/real-pay-atlas)
 - **[Mercedes-Benz](https://clayfolks.github.io/Mercedes-Benz/)**: an educational recreation of the Mercedes-Benz U.S. website, built with HTML, CSS, and JavaScript. [Live site](https://clayfolks.github.io/Mercedes-Benz/) · [Repo](https://github.com/ClayFolks/Mercedes-Benz)
 
 ### Tech I use
@@ -25,21 +26,3 @@ Developer in Virginia building practical, privacy-first web apps and PWAs.
 ### Support my work
 
 If you find my projects useful, you can support me on [Ko-fi](https://ko-fi.com/clayfolks). ☕
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
