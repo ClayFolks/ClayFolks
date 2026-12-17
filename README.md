@@ -26,3 +26,21 @@ Developer in Virginia building practical, privacy-first web apps and PWAs.
 ### Support my work
 
 If you find my projects useful, you can support me on [Ko-fi](https://ko-fi.com/clayfolks). ☕
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
