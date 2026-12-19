@@ -28,6 +28,10 @@ Developer in Virginia building practical, privacy-first web apps and PWAs.
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 
+### ClayFolks Pro & All-Access Pass
+
+All 12 interactive apps above include about 25% of their features free. The rest unlocks with an optional Pro license: $4.99 per app, or the [$19.99 All-Access Pass](https://payhip.com/b/DQT94), which unlocks Pro in all 12 apps with one key. Each app's README lists what stays free and what Pro adds.
+
 ### Support my work
 
 If you find my projects useful, you can support me on [Ko-fi](https://ko-fi.com/clayfolks). ☕
