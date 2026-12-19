@@ -16,6 +16,8 @@ Developer in Virginia building practical, privacy-first web apps and PWAs.
 - **[Lease Red-Flag Lab](https://clayfolks.github.io/lease-red-flag-lab/)**: interactive apartment-lease clause checker that flags hidden fees, auto-renewal traps, and deposit pitfalls in plain English, with polite counter-wording. [Live app](https://clayfolks.github.io/lease-red-flag-lab/) · [Repo](https://github.com/ClayFolks/lease-red-flag-lab)
 - **[Soundscape Mixer](https://clayfolks.github.io/soundscape-mixer/)**: layer synthesized rain, fireplace, ocean surf, café murmur, vinyl hiss, and brown and pink noise, with presets, a live visualizer, a Pomodoro focus timer, and shareable mix links. [Live app](https://clayfolks.github.io/soundscape-mixer/) · [Repo](https://github.com/ClayFolks/soundscape-mixer)
 - **[Orbit Sandbox](https://clayfolks.github.io/orbit-sandbox/)**: interactive 2D gravity and solar-system simulator with a slingshot launcher, orbital trails, and presets like binary stars and the figure-eight three-body orbit. [Live app](https://clayfolks.github.io/orbit-sandbox/) · [Repo](https://github.com/ClayFolks/orbit-sandbox)
+- **[PromptForge Studio](https://clayfolks.github.io/promptforge-studio/)**: describe an app idea in plain English and get a working, interactive web app in a live preview, with a parsed spec inspector, theme customizer, and standalone HTML export. [Live app](https://clayfolks.github.io/promptforge-studio/) · [Repo](https://github.com/ClayFolks/promptforge-studio)
+- **[CytoMorph Lab](https://clayfolks.github.io/cytomorph-lab/)**: browser-based cell morphology and nuclear atypia analyzer with real-time segmentation, per-cell morphometry, radar charts, and an explainable Atypia Risk Index, for research and education. [Live app](https://clayfolks.github.io/cytomorph-lab/) · [Repo](https://github.com/ClayFolks/cytomorph-lab)
 - **[Mercedes-Benz](https://clayfolks.github.io/Mercedes-Benz/)**: an educational recreation of the Mercedes-Benz U.S. website, built with HTML, CSS, and JavaScript. [Live site](https://clayfolks.github.io/Mercedes-Benz/) · [Repo](https://github.com/ClayFolks/Mercedes-Benz)
 
 ### Tech I use
@@ -30,7 +32,7 @@ Developer in Virginia building practical, privacy-first web apps and PWAs.
 
 ### ClayFolks Pro & All-Access Pass
 
-All 12 interactive apps above include about 25% of their features free. The rest unlocks with an optional Pro license: $4.99 per app, or the [$19.99 All-Access Pass](https://payhip.com/b/DQT94), which unlocks Pro in all 12 apps with one key. Each app's README lists what stays free and what Pro adds.
+All 14 interactive apps above include about 25% of their features free. The rest unlocks with an optional Pro license: $4.99 per app, or the [$19.99 All-Access Pass](https://payhip.com/b/DQT94), which unlocks Pro in all 14 apps with one key. Each app's README lists what stays free and what Pro adds.
 
 ### Support my work
 
