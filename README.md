@@ -32,7 +32,7 @@ Developer in Virginia building practical, privacy-first web apps and PWAs.
 
 ### ClayFolks Pro & All-Access Pass
 
-All 14 interactive apps above include about 25% of their features free. The rest unlocks with an optional Pro license: $4.99 per app, or the [$19.99 All-Access Pass](https://payhip.com/b/DQT94), which unlocks Pro in all 14 apps with one key. Each app's README lists what stays free and what Pro adds.
+All 14 interactive apps above include about 25% of their features free. The rest unlocks with an optional Pro license: $4.99 per app, or the [$29.99 All-Access Pass](https://payhip.com/b/DQT94), which unlocks Pro in all 14 apps with one key. Each app's README lists what stays free and what Pro adds.
 
 ### Support my work
 
