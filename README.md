@@ -20,8 +20,13 @@ Developer in Virginia building practical, privacy-first web apps and PWAs.
 - **[CytoMorph Lab](https://clayfolks.github.io/cytomorph-lab/)**: browser-based cell morphology and nuclear atypia analyzer with real-time segmentation, per-cell morphometry, radar charts, and an explainable Atypia Risk Index, for research and education. [Live app](https://clayfolks.github.io/cytomorph-lab/) · [Repo](https://github.com/ClayFolks/cytomorph-lab)
 - **[CircuitForge Lab](https://clayfolks.github.io/circuitforge-lab/)**: interactive drag-and-drop logic-gate and digital-circuit simulator with live animated signal flow, instant truth tables, binary/hex probes, clock oscillator, and custom IC export. [Live app](https://clayfolks.github.io/circuitforge-lab/) · [Repo](https://github.com/ClayFolks/circuitforge-lab)
 - **[NutritionLabel X-Ray](https://clayfolks.github.io/nutrition-label-xray/)**: privacy-first packaged-food ingredient and nutrition-label analyzer that flags ultra-processed additives, hidden sugar aliases, sodium load, NOVA processing group, and cost-per-gram of protein. [Live app](https://clayfolks.github.io/nutrition-label-xray/) · [Repo](https://github.com/ClayFolks/nutrition-label-xray)
+- **[Home Offer Lab](https://clayfolks.github.io/home-offer-lab/)**: compare renting vs. buying over 5–30 years with mortgage amortization, PMI, property taxes, HOA, maintenance, and refinance stress tests. [Live app](https://clayfolks.github.io/home-offer-lab/) · [Repo](https://github.com/ClayFolks/home-offer-lab)
+- **[Wave & Optics Lab](https://clayfolks.github.io/wave-optics-lab/)**: interactive 2D ray-optics and wave-interference playground with lenses, mirrors, prisms, dispersion, and a double-slit lab. [Live app](https://clayfolks.github.io/wave-optics-lab/) · [Repo](https://github.com/ClayFolks/wave-optics-lab)
 - **[Persian Proverb Atlas](https://clayfolks.github.io/persian-proverb-atlas/)**: explore 65 Persian proverbs and idioms with Farsi script, transliteration, literal vs. real meaning, and English equivalents, plus a proverb of the day and a quiz. [Live app](https://clayfolks.github.io/persian-proverb-atlas/) · [Repo](https://github.com/ClayFolks/persian-proverb-atlas)
 - **[RoadAtlas Offline](https://clayfolks.github.io/roadatlas-offline/)**: offline-first North American road-trip planner with a built-in map, multi-stop and round-trip routes, OSRM road routing with an offline estimate fallback, day-by-day budgets in USD or CAD, nearby places, and JSON backup. [Live app](https://clayfolks.github.io/roadatlas-offline/) · [Repo](https://github.com/ClayFolks/roadatlas-offline)
+- **[Car Deal X-Ray](https://clayfolks.github.io/car-deal-xray/)**: used-car true cost and deal checker that turns price, mileage, fuel economy, and loan terms into a 5-year ownership cost, depreciation curve, and fair-offer range. [Live app](https://clayfolks.github.io/car-deal-xray/) · [Repo](https://github.com/ClayFolks/car-deal-xray)
+- **[Palette A11y Lab](https://clayfolks.github.io/palette-a11y-lab/)**: color palette and accessibility studio that generates UI palettes, simulates color blindness, checks WCAG AA and AAA contrast, and exports CSS variables or JSON design tokens. [Live app](https://clayfolks.github.io/palette-a11y-lab/) · [Repo](https://github.com/ClayFolks/palette-a11y-lab)
+- **[Hallucination Hunter](https://clayfolks.github.io/hallucination-hunter/)**: AI verification gym and live citation auditor that helps you spot fake citations, twisted stats, misleading charts, and out-of-time quotes, then checks real sources against Crossref, OpenAlex, and the Wayback Machine. [Live app](https://clayfolks.github.io/hallucination-hunter/) · [Repo](https://github.com/ClayFolks/hallucination-hunter)
 - **[Mercedes-Benz](https://clayfolks.github.io/Mercedes-Benz/)**: an educational recreation of the Mercedes-Benz U.S. website, built with HTML, CSS, and JavaScript. [Live site](https://clayfolks.github.io/Mercedes-Benz/) · [Repo](https://github.com/ClayFolks/Mercedes-Benz)
 
 ### Tech I use
@@ -33,29 +38,12 @@ Developer in Virginia building practical, privacy-first web apps and PWAs.
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat&logo=react&logoColor=61DAFB)
 
-### ClayFolks Pro & All-Access Pass
+### ClayFolks Pro & Bundles
 
-All 16 interactive apps above include about 25% of their features free. The rest unlocks with an optional Pro license: $4.99 per app, or the [$29.99 All-Access Pass](https://payhip.com/b/DQT94), which unlocks Pro in all 16 apps with one key. Each app's README lists what stays free and what Pro adds.
+There are 23 interactive apps above. 22 of them include about 25% of their features free; the rest unlocks with an optional Pro license at $4.99 per app. The [$29.99 ClayFolks All-Access Pass](https://payhip.com/b/DQT94) unlocks Pro in all 22 of those apps with one key. [ClayFolks Bundle 2 (10 New Apps)](https://payhip.com/b/SZ2GI) is $24.99 on Payhip, and the same bundle is [$24.99 on Ko-fi](https://ko-fi.com/s/fac6492200). RoadAtlas Offline is separate and unlocks with a [$3.99 access code](https://payhip.com/b/rUY73). Each app's README lists what stays free and what Pro adds.
 
 ### Support my work
 
-If you find my projects useful, you can support me on [Ko-fi](https://ko-fi.com/clayfolks). ☕
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+If you find my projects useful, you can support me on [Ko-fi](https://ko-fi.com/clayfolks). ☕ Apps and bundles are also in the [Payhip shop](https://payhip.com/SteadyPagesStudio) and the [Ko-fi shop](https://ko-fi.com/clayfolks/shop).
