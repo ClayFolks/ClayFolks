@@ -52,6 +52,10 @@ Developer in Virginia building practical, privacy-first web apps and PWAs.
   - **Languages / Tech Stack:** HTML5, CSS3, JavaScript, React Native, JSON, RESTful API (Node.js)
 - **[PassGate Kit](https://clayfolks.github.io/passgate-kit/)**: reusable password and PIN protection component for React Native (iOS, Android, and React Native Web) and websites, with 5 visual styles, 4 security levels including a salted PBKDF2 hash gate and an AES-256-GCM encrypted vault, a live preview studio, and code export. Pro is [$4.99](https://payhip.com/b/d7eV0). [Live studio](https://clayfolks.github.io/passgate-kit/) · [Repo](https://github.com/ClayFolks/passgate-kit)
   - **Languages / Tech Stack:** TypeScript, React Native, HTML5, CSS3, JavaScript, Python (FastAPI), Go, JSON, RESTful API
+- **[SQL Join Studio](https://clayfolks.github.io/sql-join-studio/)**: visual SQL join lab that draws INNER, LEFT, RIGHT, and FULL joins row by row on sample JSON data, with a live query editor, a step-by-step walkthrough, a quiz, and joins on your own JSON. Pro unlocks with the [$29.99 All-Access Pass](https://payhip.com/b/DQT94). [Live app](https://clayfolks.github.io/sql-join-studio/) · [Repo](https://github.com/ClayFolks/sql-join-studio)
+  - **Languages / Tech Stack:** SQL (SQLite), Python (FastAPI), TypeScript, React Native, HTML5, CSS3, JavaScript, JSON, RESTful API (Node.js)
+- **[Debt Payoff Arena](https://clayfolks.github.io/debt-snowball-arena/)**: avalanche vs. snowball debt payoff comparison across multiple balances, with payoff dates, interest saved, extra-payment curves, one-time payments, and a month-by-month schedule. Pro unlocks with the [$29.99 All-Access Pass](https://payhip.com/b/DQT94). [Live app](https://clayfolks.github.io/debt-snowball-arena/) · [Repo](https://github.com/ClayFolks/debt-snowball-arena)
+  - **Languages / Tech Stack:** Go, Python, TypeScript, React Native, HTML5, CSS3, JavaScript, JSON, RESTful API (Node.js, Go)
 - **[Mercedes-Benz](https://clayfolks.github.io/Mercedes-Benz/)**: an educational recreation of the Mercedes-Benz U.S. website, built with HTML, CSS, and JavaScript. [Live site](https://clayfolks.github.io/Mercedes-Benz/) · [Repo](https://github.com/ClayFolks/Mercedes-Benz)
   - **Languages / Tech Stack:** HTML5, CSS3, JavaScript
 
@@ -65,10 +69,13 @@ Developer in Virginia building practical, privacy-first web apps and PWAs.
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 
 ### ClayFolks Pro & Bundles
 
-There are 25 projects listed above: 23 interactive apps, the PassGate Kit component, and the Mercedes-Benz demo site. 23 of them (22 apps plus PassGate Kit) include a free preview tier; the rest unlocks with an optional Pro license at $4.99 per app or component. The [$29.99 ClayFolks All-Access Pass](https://payhip.com/b/DQT94) unlocks Pro in all 23 of those apps and components with one key. [ClayFolks Bundle 2 (10 New Apps)](https://payhip.com/b/SZ2GI) is $24.99 on Payhip, and the same bundle is [$24.99 on Ko-fi](https://ko-fi.com/s/fac6492200). RoadAtlas Offline is separate and unlocks with a [$3.99 access code](https://payhip.com/b/rUY73). Each app's README lists what stays free and what Pro adds.
+There are 27 projects listed above: 25 interactive apps, the PassGate Kit component, and the Mercedes-Benz demo site. 25 of them (24 apps plus PassGate Kit) include a free preview tier; the rest unlocks with an optional Pro license. Single licenses are $4.99 per app or component for 23 of them; SQL Join Studio and Debt Payoff Arena unlock with the All-Access Pass. The [$29.99 ClayFolks All-Access Pass](https://payhip.com/b/DQT94) unlocks Pro in all 25 of those apps and components with one key. [ClayFolks Bundle 2 (10 New Apps)](https://payhip.com/b/SZ2GI) is $24.99 on Payhip, and the same bundle is [$24.99 on Ko-fi](https://ko-fi.com/s/fac6492200). RoadAtlas Offline is separate and unlocks with a [$3.99 access code](https://payhip.com/b/rUY73). Each app's README lists what stays free and what Pro adds.
 
 ### Support my work
 
