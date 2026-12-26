@@ -5,29 +5,55 @@ Developer in Virginia building practical, privacy-first web apps and PWAs.
 ### Featured projects
 
 - **[Subscription Slayer](https://clayfolks.github.io/subscription-slayer/)**: find forgotten subscriptions, see what they really cost, and track what you save by cancelling them. A private, offline-first PWA with no account or backend. [Live app](https://clayfolks.github.io/subscription-slayer/) · [Repo](https://github.com/ClayFolks/subscription-slayer)
+  - **Languages / Tech Stack:** TypeScript, React, Vite, HTML5, CSS3, PWA
 - **[Scam Radar](https://clayfolks.github.io/scam-radar/)**: paste a suspicious text or link and see the risk, with highlighted red flags, a link inspector, and a quiz. Works offline. [Live app](https://clayfolks.github.io/scam-radar/) · [Repo](https://github.com/ClayFolks/scam-radar)
+  - **Languages / Tech Stack:** TypeScript, React, Vite, HTML5, CSS3, JSON, PWA
 - **[Negotiation Gym](https://clayfolks.github.io/negotiation-gym/)**: practice salary, raise, bill, rent, car, and freelance negotiations in branching scenarios, with scoring, a tactic library, and a script builder. [Live app](https://clayfolks.github.io/negotiation-gym/) · [Repo](https://github.com/ClayFolks/negotiation-gym)
+  - **Languages / Tech Stack:** TypeScript, React, Vite, HTML5, CSS3, JSON, PWA
 - **[Rumi Daily](https://clayfolks.github.io/rumi-daily/)**: a small installable web app that shows one couplet of Rumi each day, in Persian and English, with favorites and shareable image cards. [Live app](https://clayfolks.github.io/rumi-daily/) · [Repo](https://github.com/ClayFolks/rumi-daily)
+  - **Languages / Tech Stack:** TypeScript, React, Vite, HTML5, CSS3, PWA
 - **[Word Roots Atlas](https://clayfolks.github.io/word-roots-atlas/)**: trace everyday English words back through the languages that carried them, with a word of the day and an origin quiz. [Live app](https://clayfolks.github.io/word-roots-atlas/) · [Repo](https://github.com/ClayFolks/word-roots-atlas)
+  - **Languages / Tech Stack:** HTML5, CSS3, JavaScript, React Native, JSON, RESTful API (Node.js)
 - **[Daylight Budget](https://clayfolks.github.io/daylight-budget/)**: see how much daylight you get around your work or school day, with sunrise, golden hour and a year-long day-length chart. [Live app](https://clayfolks.github.io/daylight-budget/) · [Repo](https://github.com/ClayFolks/daylight-budget)
+  - **Languages / Tech Stack:** HTML5, CSS3, JavaScript, React Native, JSON, RESTful API (Node.js)
 - **[Real Pay Atlas](https://clayfolks.github.io/real-pay-atlas/)**: compare what a paycheck actually buys across 36 global cities after taxes, rent, living costs and currency exchange. [Live app](https://clayfolks.github.io/real-pay-atlas/) · [Repo](https://github.com/ClayFolks/real-pay-atlas)
+  - **Languages / Tech Stack:** HTML5, CSS3, JavaScript, React Native, JSON, RESTful API (Node.js)
 - **[Bias Arena](https://clayfolks.github.io/bias-arena/)**: interactive cognitive-bias lab with 24 everyday decision scenarios, a personal bias profile chart, a bias field guide, and a debiasing checklist. [Live app](https://clayfolks.github.io/bias-arena/) · [Repo](https://github.com/ClayFolks/bias-arena)
+  - **Languages / Tech Stack:** HTML5, CSS3, JavaScript, React Native, JSON, RESTful API (Node.js)
 - **[Door-to-Door Race](https://clayfolks.github.io/door-to-door-race/)**: compare flying, driving, and taking the train between cities by true door-to-door time and total cost, with a break-even distance curve. [Live app](https://clayfolks.github.io/door-to-door-race/) · [Repo](https://github.com/ClayFolks/door-to-door-race)
+  - **Languages / Tech Stack:** HTML5, CSS3, JavaScript, React Native, JSON, RESTful API (Node.js)
 - **[Lease Red-Flag Lab](https://clayfolks.github.io/lease-red-flag-lab/)**: interactive apartment-lease clause checker that flags hidden fees, auto-renewal traps, and deposit pitfalls in plain English, with polite counter-wording. [Live app](https://clayfolks.github.io/lease-red-flag-lab/) · [Repo](https://github.com/ClayFolks/lease-red-flag-lab)
+  - **Languages / Tech Stack:** HTML5, CSS3, JavaScript, React Native, JSON, RESTful API (Node.js)
 - **[Soundscape Mixer](https://clayfolks.github.io/soundscape-mixer/)**: layer synthesized rain, fireplace, ocean surf, café murmur, vinyl hiss, and brown and pink noise, with presets, a live visualizer, a Pomodoro focus timer, and shareable mix links. [Live app](https://clayfolks.github.io/soundscape-mixer/) · [Repo](https://github.com/ClayFolks/soundscape-mixer)
+  - **Languages / Tech Stack:** HTML5, CSS3, JavaScript, React Native, JSON, RESTful API (Node.js)
 - **[Orbit Sandbox](https://clayfolks.github.io/orbit-sandbox/)**: interactive 2D gravity and solar-system simulator with a slingshot launcher, orbital trails, and presets like binary stars and the figure-eight three-body orbit. [Live app](https://clayfolks.github.io/orbit-sandbox/) · [Repo](https://github.com/ClayFolks/orbit-sandbox)
+  - **Languages / Tech Stack:** HTML5, CSS3, JavaScript, React Native, JSON, RESTful API (Node.js)
 - **[PromptForge Studio](https://clayfolks.github.io/promptforge-studio/)**: describe an app idea in plain English and get a working, interactive web app in a live preview, with a parsed spec inspector, theme customizer, and standalone HTML export. [Live app](https://clayfolks.github.io/promptforge-studio/) · [Repo](https://github.com/ClayFolks/promptforge-studio)
+  - **Languages / Tech Stack:** HTML5, CSS3, JavaScript, React Native, JSON, RESTful API (Node.js)
 - **[CytoMorph Lab](https://clayfolks.github.io/cytomorph-lab/)**: browser-based cell morphology and nuclear atypia analyzer with real-time segmentation, per-cell morphometry, radar charts, and an explainable Atypia Risk Index, for research and education. [Live app](https://clayfolks.github.io/cytomorph-lab/) · [Repo](https://github.com/ClayFolks/cytomorph-lab)
+  - **Languages / Tech Stack:** HTML5, CSS3, JavaScript, React Native, JSON, RESTful API (Node.js)
 - **[CircuitForge Lab](https://clayfolks.github.io/circuitforge-lab/)**: interactive drag-and-drop logic-gate and digital-circuit simulator with live animated signal flow, instant truth tables, binary/hex probes, clock oscillator, and custom IC export. [Live app](https://clayfolks.github.io/circuitforge-lab/) · [Repo](https://github.com/ClayFolks/circuitforge-lab)
+  - **Languages / Tech Stack:** HTML5, CSS3, JavaScript, React Native, JSON, RESTful API (Node.js)
 - **[NutritionLabel X-Ray](https://clayfolks.github.io/nutrition-label-xray/)**: privacy-first packaged-food ingredient and nutrition-label analyzer that flags ultra-processed additives, hidden sugar aliases, sodium load, NOVA processing group, and cost-per-gram of protein. [Live app](https://clayfolks.github.io/nutrition-label-xray/) · [Repo](https://github.com/ClayFolks/nutrition-label-xray)
+  - **Languages / Tech Stack:** HTML5, CSS3, JavaScript, React Native, JSON, RESTful API (Node.js)
 - **[Home Offer Lab](https://clayfolks.github.io/home-offer-lab/)**: compare renting vs. buying over 5–30 years with mortgage amortization, PMI, property taxes, HOA, maintenance, and refinance stress tests. [Live app](https://clayfolks.github.io/home-offer-lab/) · [Repo](https://github.com/ClayFolks/home-offer-lab)
+  - **Languages / Tech Stack:** HTML5, CSS3, JavaScript, React Native, JSON, RESTful API (Node.js)
 - **[Wave & Optics Lab](https://clayfolks.github.io/wave-optics-lab/)**: interactive 2D ray-optics and wave-interference playground with lenses, mirrors, prisms, dispersion, and a double-slit lab. [Live app](https://clayfolks.github.io/wave-optics-lab/) · [Repo](https://github.com/ClayFolks/wave-optics-lab)
+  - **Languages / Tech Stack:** HTML5, CSS3, JavaScript, React Native, JSON, RESTful API (Node.js)
 - **[Persian Proverb Atlas](https://clayfolks.github.io/persian-proverb-atlas/)**: explore 65 Persian proverbs and idioms with Farsi script, transliteration, literal vs. real meaning, and English equivalents, plus a proverb of the day and a quiz. [Live app](https://clayfolks.github.io/persian-proverb-atlas/) · [Repo](https://github.com/ClayFolks/persian-proverb-atlas)
+  - **Languages / Tech Stack:** HTML5, CSS3, JavaScript, React Native, JSON, RESTful API (Node.js)
 - **[RoadAtlas Offline](https://clayfolks.github.io/roadatlas-offline/)**: offline-first North American road-trip planner with a built-in map, multi-stop and round-trip routes, OSRM road routing with an offline estimate fallback, day-by-day budgets in USD or CAD, nearby places, and JSON backup. [Live app](https://clayfolks.github.io/roadatlas-offline/) · [Repo](https://github.com/ClayFolks/roadatlas-offline)
+  - **Languages / Tech Stack:** HTML5, CSS3, JavaScript, React Native, JSON, RESTful API (Node.js)
 - **[Car Deal X-Ray](https://clayfolks.github.io/car-deal-xray/)**: used-car true cost and deal checker that turns price, mileage, fuel economy, and loan terms into a 5-year ownership cost, depreciation curve, and fair-offer range. [Live app](https://clayfolks.github.io/car-deal-xray/) · [Repo](https://github.com/ClayFolks/car-deal-xray)
+  - **Languages / Tech Stack:** HTML5, CSS3, JavaScript, React Native, JSON, RESTful API (Node.js)
 - **[Palette A11y Lab](https://clayfolks.github.io/palette-a11y-lab/)**: color palette and accessibility studio that generates UI palettes, simulates color blindness, checks WCAG AA and AAA contrast, and exports CSS variables or JSON design tokens. [Live app](https://clayfolks.github.io/palette-a11y-lab/) · [Repo](https://github.com/ClayFolks/palette-a11y-lab)
+  - **Languages / Tech Stack:** HTML5, CSS3, JavaScript, React Native, JSON, RESTful API (Node.js)
 - **[Hallucination Hunter](https://clayfolks.github.io/hallucination-hunter/)**: AI verification gym and live citation auditor that helps you spot fake citations, twisted stats, misleading charts, and out-of-time quotes, then checks real sources against Crossref, OpenAlex, and the Wayback Machine. [Live app](https://clayfolks.github.io/hallucination-hunter/) · [Repo](https://github.com/ClayFolks/hallucination-hunter)
+  - **Languages / Tech Stack:** HTML5, CSS3, JavaScript, React Native, JSON, RESTful API (Node.js)
+- **[PassGate Kit](https://clayfolks.github.io/passgate-kit/)**: reusable password and PIN protection component for React Native (iOS, Android, and React Native Web) and websites, with 5 visual styles, 4 security levels including a salted PBKDF2 hash gate and an AES-256-GCM encrypted vault, a live preview studio, and code export. Pro is $4.99. [Live studio](https://clayfolks.github.io/passgate-kit/) · [Repo](https://github.com/ClayFolks/passgate-kit)
+  - **Languages / Tech Stack:** TypeScript, React Native, HTML5, CSS3, JavaScript, Python (FastAPI), Go, JSON, RESTful API
 - **[Mercedes-Benz](https://clayfolks.github.io/Mercedes-Benz/)**: an educational recreation of the Mercedes-Benz U.S. website, built with HTML, CSS, and JavaScript. [Live site](https://clayfolks.github.io/Mercedes-Benz/) · [Repo](https://github.com/ClayFolks/Mercedes-Benz)
+  - **Languages / Tech Stack:** HTML5, CSS3, JavaScript
 
 ### Tech I use
 
@@ -42,7 +68,7 @@ Developer in Virginia building practical, privacy-first web apps and PWAs.
 
 ### ClayFolks Pro & Bundles
 
-There are 23 interactive apps above. 22 of them include about 25% of their features free; the rest unlocks with an optional Pro license at $4.99 per app. The [$29.99 ClayFolks All-Access Pass](https://payhip.com/b/DQT94) unlocks Pro in all 22 of those apps with one key. [ClayFolks Bundle 2 (10 New Apps)](https://payhip.com/b/SZ2GI) is $24.99 on Payhip, and the same bundle is [$24.99 on Ko-fi](https://ko-fi.com/s/fac6492200). RoadAtlas Offline is separate and unlocks with a [$3.99 access code](https://payhip.com/b/rUY73). Each app's README lists what stays free and what Pro adds.
+There are 25 projects listed above: 23 interactive apps, the PassGate Kit component, and the Mercedes-Benz demo site. 23 of them (22 apps plus PassGate Kit) include a free preview tier; the rest unlocks with an optional Pro license at $4.99 per app or component. The [$29.99 ClayFolks All-Access Pass](https://payhip.com/b/DQT94) unlocks Pro in all 23 of those apps and components with one key. [ClayFolks Bundle 2 (10 New Apps)](https://payhip.com/b/SZ2GI) is $24.99 on Payhip, and the same bundle is [$24.99 on Ko-fi](https://ko-fi.com/s/fac6492200). RoadAtlas Offline is separate and unlocks with a [$3.99 access code](https://payhip.com/b/rUY73). Each app's README lists what stays free and what Pro adds.
 
 ### Support my work
 
