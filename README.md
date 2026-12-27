@@ -58,6 +58,8 @@ Developer in Virginia building practical, privacy-first web apps and PWAs.
   - **Languages / Tech Stack:** Go, Python, TypeScript, React Native, HTML5, CSS3, JavaScript, JSON, RESTful API (Node.js, Go)
 - **[Mortgage Stress Tester](https://clayfolks.github.io/mortgage-stress-tester/)**: professional mortgage amortization, PMI removal, refinance break-even, and rent-versus-buy stress testing, with CSV exports and executive reports. Pro is $4.99 one-time; also unlocks with the [$29.99 ClayFolks All-Access Pass](https://payhip.com/b/DQT94). [Live app](https://clayfolks.github.io/mortgage-stress-tester/) · [Repo](https://github.com/ClayFolks/mortgage-stress-tester)
   - **Languages / Tech Stack:** TypeScript, HTML5, CSS3, JavaScript, JSON, React Native, Expo, PWA
+- **[Regex & Log Parser Workbench](https://clayfolks.github.io/regex-log-workbench/)**: professional regex builder and tester with live match highlighting, numbered and named capture groups, token explanations and log-format presets, plus a multi-line server log parser with grok patterns, severity, status and time filters, frequency charts, and CSV, JSON and SQL export. Includes a Rust parser core and CLI. Pro is $4.99 one-time; also unlocks with the [$29.99 ClayFolks All-Access Pass](https://payhip.com/b/DQT94). [Live app](https://clayfolks.github.io/regex-log-workbench/) · [Repo](https://github.com/ClayFolks/regex-log-workbench)
+  - **Languages / Tech Stack:** TypeScript, Rust, HTML5, CSS3, JavaScript, JSON, WebAssembly (Rust), PWA
 - **[Mercedes-Benz](https://clayfolks.github.io/Mercedes-Benz/)**: an educational recreation of the Mercedes-Benz U.S. website, built with HTML, CSS, and JavaScript. [Live site](https://clayfolks.github.io/Mercedes-Benz/) · [Repo](https://github.com/ClayFolks/Mercedes-Benz)
   - **Languages / Tech Stack:** HTML5, CSS3, JavaScript
 
@@ -72,12 +74,13 @@ Developer in Virginia building practical, privacy-first web apps and PWAs.
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 
 ### ClayFolks Pro & Bundles
 
-There are 28 projects listed above: 26 interactive apps, the PassGate Kit component, and the Mercedes-Benz demo site. 26 of them (25 apps plus PassGate Kit) include a free preview tier; the rest unlocks with an optional Pro license. Single licenses are $4.99 per app or component for 24 of them; SQL Join Studio and Debt Payoff Arena unlock with the All-Access Pass. The [$29.99 ClayFolks All-Access Pass](https://payhip.com/b/DQT94) unlocks Pro in all 26 of those apps and components with one key. [ClayFolks Bundle 2 (10 New Apps)](https://payhip.com/b/SZ2GI) is $24.99 on Payhip, and the same bundle is [$24.99 on Ko-fi](https://ko-fi.com/s/fac6492200). RoadAtlas Offline is separate and unlocks with a [$3.99 access code](https://payhip.com/b/rUY73). Each app's README lists what stays free and what Pro adds.
+There are 29 projects listed above: 27 interactive apps, the PassGate Kit component, and the Mercedes-Benz demo site. 27 of them (26 apps plus PassGate Kit) include a free preview tier; the rest unlocks with an optional Pro license. Single licenses are $4.99 per app or component for 25 of them; SQL Join Studio and Debt Payoff Arena unlock with the All-Access Pass. The [$29.99 ClayFolks All-Access Pass](https://payhip.com/b/DQT94) unlocks Pro in all 27 of those apps and components with one key. [ClayFolks Bundle 2 (10 New Apps)](https://payhip.com/b/SZ2GI) is $24.99 on Payhip, and the same bundle is [$24.99 on Ko-fi](https://ko-fi.com/s/fac6492200). RoadAtlas Offline is separate and unlocks with a [$3.99 access code](https://payhip.com/b/rUY73). Each app's README lists what stays free and what Pro adds.
 
 ### Support my work
 
