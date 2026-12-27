@@ -2,6 +2,11 @@
 
 Developer in Virginia building practical, privacy-first web apps and PWAs.
 
+### Steady Pages Studio
+
+Browse the complete collection of field manuals, illustrated classics, Persian collector's editions, and ClayFolks Pro apps in the **[Steady Pages Studio storefront](https://clayfolks.github.io/steady-pages-studio/)**. [Repo](https://github.com/ClayFolks/steady-pages-studio)
+- **Languages / Tech Stack:** HTML5, CSS3, JavaScript, JSON, PWA
+
 ### Featured projects
 
 - **[Subscription Slayer](https://clayfolks.github.io/subscription-slayer/)**: find forgotten subscriptions, see what they really cost, and track what you save by cancelling them. A private, offline-first PWA with no account or backend. [Live app](https://clayfolks.github.io/subscription-slayer/) · [Repo](https://github.com/ClayFolks/subscription-slayer)
