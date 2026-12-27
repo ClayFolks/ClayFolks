@@ -56,6 +56,8 @@ Developer in Virginia building practical, privacy-first web apps and PWAs.
   - **Languages / Tech Stack:** SQL (SQLite), SQLite WebAssembly (sql.js), Python (FastAPI), TypeScript, React Native, HTML5, CSS3, JavaScript, JSON, RESTful API (Node.js)
 - **[Debt Payoff Arena](https://clayfolks.github.io/debt-snowball-arena/)**: professional amortization and strategy engine: multi-debt portfolio manager, avalanche, snowball, custom priority, consolidation and balance transfer comparison, payoff charts, and a month-by-month schedule. Pro unlocks with the [$29.99 All-Access Pass](https://payhip.com/b/DQT94). [Live app](https://clayfolks.github.io/debt-snowball-arena/) · [Repo](https://github.com/ClayFolks/debt-snowball-arena)
   - **Languages / Tech Stack:** Go, Python, TypeScript, React Native, HTML5, CSS3, JavaScript, JSON, RESTful API (Node.js, Go)
+- **[Mortgage Stress Tester](https://clayfolks.github.io/mortgage-stress-tester/)**: professional mortgage amortization, PMI removal, refinance break-even, and rent-versus-buy stress testing, with CSV exports and executive reports. Pro is $4.99 one-time; also unlocks with the [$29.99 ClayFolks All-Access Pass](https://payhip.com/b/DQT94). [Live app](https://clayfolks.github.io/mortgage-stress-tester/) · [Repo](https://github.com/ClayFolks/mortgage-stress-tester)
+  - **Languages / Tech Stack:** TypeScript, HTML5, CSS3, JavaScript, JSON, React Native, Expo, PWA
 - **[Mercedes-Benz](https://clayfolks.github.io/Mercedes-Benz/)**: an educational recreation of the Mercedes-Benz U.S. website, built with HTML, CSS, and JavaScript. [Live site](https://clayfolks.github.io/Mercedes-Benz/) · [Repo](https://github.com/ClayFolks/Mercedes-Benz)
   - **Languages / Tech Stack:** HTML5, CSS3, JavaScript
 
@@ -75,7 +77,7 @@ Developer in Virginia building practical, privacy-first web apps and PWAs.
 
 ### ClayFolks Pro & Bundles
 
-There are 27 projects listed above: 25 interactive apps, the PassGate Kit component, and the Mercedes-Benz demo site. 25 of them (24 apps plus PassGate Kit) include a free preview tier; the rest unlocks with an optional Pro license. Single licenses are $4.99 per app or component for 23 of them; SQL Join Studio and Debt Payoff Arena unlock with the All-Access Pass. The [$29.99 ClayFolks All-Access Pass](https://payhip.com/b/DQT94) unlocks Pro in all 25 of those apps and components with one key. [ClayFolks Bundle 2 (10 New Apps)](https://payhip.com/b/SZ2GI) is $24.99 on Payhip, and the same bundle is [$24.99 on Ko-fi](https://ko-fi.com/s/fac6492200). RoadAtlas Offline is separate and unlocks with a [$3.99 access code](https://payhip.com/b/rUY73). Each app's README lists what stays free and what Pro adds.
+There are 28 projects listed above: 26 interactive apps, the PassGate Kit component, and the Mercedes-Benz demo site. 26 of them (25 apps plus PassGate Kit) include a free preview tier; the rest unlocks with an optional Pro license. Single licenses are $4.99 per app or component for 24 of them; SQL Join Studio and Debt Payoff Arena unlock with the All-Access Pass. The [$29.99 ClayFolks All-Access Pass](https://payhip.com/b/DQT94) unlocks Pro in all 26 of those apps and components with one key. [ClayFolks Bundle 2 (10 New Apps)](https://payhip.com/b/SZ2GI) is $24.99 on Payhip, and the same bundle is [$24.99 on Ko-fi](https://ko-fi.com/s/fac6492200). RoadAtlas Offline is separate and unlocks with a [$3.99 access code](https://payhip.com/b/rUY73). Each app's README lists what stays free and what Pro adds.
 
 ### Support my work
 
