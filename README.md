@@ -6,6 +6,7 @@ Developer in Virginia building practical, privacy-first web apps and PWAs.
 
 Browse the complete collection of field manuals, illustrated classics, Persian collector's editions, and ClayFolks Pro apps in the **[Steady Pages Studio storefront](https://clayfolks.github.io/steady-pages-studio/)**. [Repo](https://github.com/ClayFolks/steady-pages-studio)
 - **Languages / Tech Stack:** HTML5, CSS3, JavaScript, JSON, PWA
+- **New 10-Book Illustrated Collector Series ($9.99 each):** [Complete 10-Book Master Knowledge Collection ($64.99)](https://payhip.com/b/TKH51) · [Engineering & Infrastructure 5-Book Bundle ($29.99)](https://payhip.com/b/uit1R) · [Architecture, Cities, Sound & Esoteric Sciences 5-Book Bundle ($29.99)](https://payhip.com/b/3TnkM) — featuring [Electrical Engineering](https://payhip.com/b/6mygb), [Architectural Engineering](https://payhip.com/b/4frmN), [Computer Engineering & Cloud Networking](https://payhip.com/b/VzbJp), [Musical Notes, Colors, Vibrations & Uplifting Chakra Music](https://payhip.com/b/VyfsU), [Mechanics, Pneumatics & Geometry](https://payhip.com/b/5Hz0j), [Alchemy & the Five Ancient Persian Sciences](https://payhip.com/b/S9yL6), [City Design & Urban Planning](https://payhip.com/b/WuXEJ), [Power Lines & Street Lighting](https://payhip.com/b/kangi), [History of Architecture](https://payhip.com/b/Zq1MG), and [Kabbalah, Tarot & the Zohar](https://payhip.com/b/FagS7).
 
 ### Featured projects
 
